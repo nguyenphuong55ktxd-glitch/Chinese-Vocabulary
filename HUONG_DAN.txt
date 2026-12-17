@@ -1,0 +1,243 @@
+﻿HƯỚNG DẪN - Chinese Vocab Mastery + giọng Microsoft Edge
+=========================================================
+
+1) Giải nén TẤT CẢ file vào cùng một thư mục (ví dụ D:\HOC\Chinese\HSK1\APP).
+   Bốn file phải nằm chung thư mục:
+     - chinese-vocab-mastery-v7.html
+     - edge_tts_server.py
+     - start_edge_tts.bat
+     - HUONG_DAN.txt
+
+2) Cần cài sẵn Python 3.9 trở lên (https://www.python.org/downloads/ - nhớ tick "Add python.exe to PATH").
+
+3) Nhấp đúp  start_edge_tts.bat
+   - Lần đầu nó tự cài thư viện edge-tts (cần Internet).
+   - Một cửa sổ đen hiện ra: GIỮ NÓ MỞ trong lúc học.
+   - Trình duyệt tự mở app tại  http://127.0.0.1:5005/
+   - Windows có thể hiện khung xanh "Windows đã bảo vệ PC của bạn": bấm "Thông tin thêm" -> "Vẫn chạy".
+
+4) LUÔN mở app bằng địa chỉ  http://127.0.0.1:5005/  (đặt dấu trang cho nó).
+   Lần đầu bấm Thu âm, Chrome hỏi quyền micro -> chọn "Cho phép mỗi khi truy cập trang web".
+   Từ đó Chrome không hỏi lại. (Mở file .html trực tiếp từ ổ đĩa thì Chrome hỏi mỗi lần.)
+
+   Nếu vẫn bị hỏi: Chrome -> Cài đặt -> Quyền riêng tư và bảo mật -> Cài đặt trang web -> Micrô
+   -> mục "Được phép sử dụng micrô" -> Thêm -> dán  http://127.0.0.1:5005
+
+5) CHUYỂN DỮ LIỆU HỌC TỪ BẢN CŨ (mở trực tiếp từ ổ đĩa) SANG ĐỊA CHỈ MỚI
+   Dữ liệu học (từ vựng, tiến độ, chuỗi ngày) lưu riêng theo từng địa chỉ, nên địa chỉ mới ban đầu trống.
+   - Ở bản cũ:  Kho từ vựng -> "Xuất JSON"
+   - Ở bản mới (http://127.0.0.1:5005/):  Kho từ vựng -> "Nhập JSON" -> chọn file vừa xuất.
+   Cài đặt giọng đọc không đi theo; chọn lại trong Kho từ vựng -> Cài đặt -> Giọng đọc mẫu.
+
+6) Dừng server: đóng cửa sổ đen (hoặc nhấn Ctrl+C trong cửa sổ đó).
+
+GHI CHÚ
+- Âm thanh đã nghe được lưu trong thư mục tts_cache (tự tạo cạnh server).
+- Muốn tải sẵn toàn bộ từ vựng để nghe tức thì / không cần mạng:
+    python edge_tts_server.py --prefetch chinese-vocab-XXXX.json
+- Nếu server báo lỗi 403 hoặc không tạo được giọng:  pip install -U edge-tts
+
+7) CÓ GÌ MỚI Ở BẢN v4
+   a) Tab "Ôn từ vựng" có 3 chế độ (đổi ở thanh phía trên):
+        - Hán tự -> Pinyin & Nghĩa     : như cũ.
+        - Nghĩa -> Viết Hán tự & Pinyin: đề cho NGHĨA TIẾNG VIỆT; bạn VIẾT TAY từng chữ Hán
+          (đúng thứ tự nét, chấm điểm từng chữ) và GÕ pinyin có thanh điệu (gõ "ni3 hao3" tự đổi thành "nǐ hǎo").
+          Chữ đạt từ 70 điểm mới tính là đúng. Nút "Gợi ý nét" hiện nét kế tiếp (bị trừ điểm).
+          Từ nhiều chữ: viết lần lượt từng chữ. Nút "Luyện nét từ này" chuyển sang chế độ 3 cho đúng từ đó.
+        - Tập viết nét                 : chính là tab "Tập viết nét" cũ, nay gộp vào đây (xem mẫu / đồ nét mờ / tự viết).
+   b) Tab "Tập viết nét" riêng không còn; điểm viết cũ của bạn vẫn giữ nguyên.
+   c) Tab MỚI "Bộ thủ" (261 mục = 214 bộ Khang Hy + 47 dạng biến thể/giản thể như 氵 亻 扌 讠 钅):
+        - Tra cứu & đối chiếu: bấm vào bộ để xem pinyin, Hán Việt, nghĩa, số nét, hoạt họa thứ tự nét,
+          chữ thông dụng có bộ đó, và các từ TRONG KHO CỦA BẠN chứa bộ đó. Có ô tìm theo chữ / pinyin / Hán Việt / số bộ (vd: 85, thuy, shuǐ).
+        - Luyện đọc : cho 1 bộ -> gõ pinyin + Hán Việt (Hán Việt gõ không dấu vẫn được).
+        - Luyện viết: cho tên/nghĩa -> viết tay bộ đó, chấm điểm theo nét.
+        - Ở tab Tập viết nét, bấm chip bộ thủ của chữ để nhảy thẳng sang bộ đó trong tab Bộ thủ.
+   d) Xuất/Nhập JSON giờ có thêm tiến độ bộ thủ (file xuất từ v3 vẫn nhập được bình thường).
+
+8) LƯU Ý CHO TẬP VIẾT
+   - Dữ liệu thứ tự nét (HanziWriter) tải từ Internet (cdn.jsdelivr.net) khi mở app lần đầu mỗi chữ.
+     Nếu không tải được, chế độ viết tay tự chuyển sang gõ bằng bàn phím và có thông báo.
+   - Viết bằng chuột / ngón tay / bút cảm ứng đều được. Viết sai thứ tự nét sẽ bị trừ điểm.
+
+9) CÓ GÌ MỚI Ở BẢN v5 - KHO TỪ VỰNG
+   a) Danh sách từ chia thành các cột riêng: Chữ Hán | Pinyin | Nghĩa (bên trái), các nút thao tác, rồi cột "Chưa học" ở ngoài cùng bên phải.
+   b) Dòng "Hiện cột" phía trên danh sách: tick/bỏ tick Chữ Hán, Pinyin, Nghĩa để ẩn/hiện từng cột
+      (ví dụ ẩn Nghĩa để tự nhớ nghĩa). Luôn giữ lại ít nhất 1 cột. Lựa chọn được nhớ cho lần sau.
+   c) Cột "Chưa học": tick vào từ bạn chưa học tới. Từ đã tick:
+        - KHÔNG xuất hiện trong "Ôn Từ Vựng" (cả 3 chế độ) và "Luyện Phát Âm";
+        - không bị tính vào số "đã thuộc" và thống kê ở Kho từ vựng / đầu trang;
+        - vẫn nằm trong kho, vẫn xem/sửa/nghe được. Bấm nút Tập viết / Luyện phát âm ngay ở dòng từ đó
+          vẫn mở được riêng từ đó.
+      Khi học tới đâu thì bỏ tick tới đó là từ lại vào phần ôn (điểm cũ nếu có vẫn giữ).
+   d) Tick nhanh nhiều từ:
+        - Giữ phím Shift rồi tick một ô khác: chọn cả một dải từ ở giữa.
+        - Ô tick trên tiêu đề cột "Chưa học": tick/bỏ tick tất cả các từ đang hiển thị
+          (kết hợp ô tìm kiếm / bộ lọc để chọn theo nhóm). Có hộp xác nhận trước khi áp dụng.
+        - Bộ lọc mới "Chưa học" để xem riêng các từ này.
+   e) Thêm/sửa từ có thêm ô "Chưa học đến từ này".
+   f) Xuất/Nhập JSON giữ nguyên cờ "Chưa học". File JSON cũ nhập vào thì mọi từ được coi là đã học.
+
+10) CÓ GÌ MỚI Ở BẢN v6 - CỘT "HÁN VIỆT" + BỘ TỪ 122 TỪ
+   a) Kho từ vựng có thêm cột "Hán Việt" (nằm giữa Pinyin và Nghĩa): Chữ Hán | Pinyin | Hán Việt | Nghĩa.
+        - Có ô tick "Hán Việt" ở dòng "Hiện cột" để ẩn/hiện như các cột khác.
+        - Màn hình điện thoại hẹp: Hán Việt hiện thành dòng chữ nhỏ màu xanh ngay dưới Pinyin
+          (để cột Nghĩa không bị bóp nhỏ). Từ máy tính bảng trở lên là một cột riêng.
+        - Ô tìm kiếm tìm được cả theo Hán Việt (gõ "thien" hoặc "thiên" đều ra 天, 今天, 明天...).
+        - Form Thêm/Sửa từ có ô "Âm Hán Việt" (tùy chọn). Nếu từ nằm trong bộ từ gốc mà bạn gõ khác,
+          form hiện nút "dùng âm có sẵn" để điền lại nhanh.
+   b) Bộ từ gốc được cập nhật đúng theo file JSON ngày 06/12/2026 của bạn: 122 từ (100 từ giáo trình
+      + 22 từ bạn tự thêm), kèm mẹo nhớ và cờ "Chưa học" (60 từ) như trong file đó.
+   c) Âm Hán Việt của 121/122 từ được điền sẵn (tra từ từ điển Hán Việt nguồn mở rồi rà lại thủ công).
+        - 哪儿 để trống vì chữ 儿 ở đây chỉ là hậu tố (không có âm Hán Việt riêng).
+        - Một số chữ có nhiều cách đọc Hán Việt (ví dụ 爸 ba/bả, 妈 má/ma, 姐 tỷ/thư): app ghi một cách
+          phổ biến; bạn muốn đổi thì bấm Sửa ở dòng đó. NÊN tự rà lại bảng Hán Việt, đừng tin tuyệt đối.
+   d) 5 từ trước đây bạn ghi Hán Việt chung vào ô Nghĩa ("Tái | Nữa, lại", "Minh | sáng", "Nhật|Mặt trời",
+      "Thiên: trời", "Hiệu | trường học...") được TÁCH RA: Hán Việt sang cột Hán Việt, ô Nghĩa chỉ còn nghĩa.
+   e) Dữ liệu đang lưu trong trình duyệt của bạn được tự bổ sung Hán Việt ngay lần mở v6 đầu tiên
+      (từ nào chưa có mới được điền; từ bạn đã tự gõ Hán Việt thì giữ nguyên). Tiến độ học, điểm số,
+      cờ "Chưa học" KHÔNG bị đụng tới.
+      Nút "Thêm từ mới, mẹo nhớ & Hán Việt" ở khu "Dữ liệu" cũng bổ sung Hán Việt cho các từ đang để trống.
+   f) Nhập file JSON cũ (chưa có Hán Việt) vẫn được: các từ nằm trong bộ từ gốc sẽ tự được điền Hán Việt;
+      từ ngoài bộ gốc thì để trống cho bạn tự nhập. Xuất JSON có thêm trường "hanviet".
+   g) Phần Ôn từ vựng: ở chế độ cho nghĩa -> viết chữ (B), dưới nghĩa có dòng "Hán Việt: ..." (như trước đây
+      bạn từng gộp Hán Việt vào nghĩa); sau khi trả lời, thẻ đáp án cũng hiện Hán Việt.
+   h) LƯU Ý: dữ liệu học nằm trong trình duyệt theo từng ĐỊA CHỈ mở app. Hãy tiếp tục mở bằng
+      http://127.0.0.1:5005/ như cũ để thấy lại dữ liệu cũ. Nếu mở bằng địa chỉ/đường dẫn khác thì
+      dùng Xuất JSON ở nơi cũ rồi Nhập JSON ở nơi mới. Trong thư mục chỉ nên để 1 file chinese-vocab-mastery-*.html
+      (xóa bản v5 cũ) để server mở đúng bản mới.
+
+11) CÓ GÌ MỚI Ở BẢN v7 - CHẤM NGHĨA THÔNG MINH HƠN + TẬP VIẾT NÉT GỢI Ý ĐÚNG TỪ
+   a) Chấm nghĩa tiếng Việt (Ôn từ vựng, chế độ "Hán tự -> Pinyin & Nghĩa"):
+        - Gõ các nghĩa theo THỨ TỰ BẤT KỲ đều đúng. Ví dụ 取 = "lấy, rút": gõ "rút, lấy", "rút lấy",
+          "rút và lấy", "rút/lấy", chỉ "lấy" hoặc chỉ "rút" đều được tính ĐÚNG.
+        - Không bắt buộc gõ đủ mọi nghĩa; bỏ qua từ đệm như "con", "cái", "quả" ("ngựa" = "con ngựa").
+        - Gõ không dấu ("rut, lay") vẫn tính đúng (hiện cảnh báo "thiếu dấu").
+        - Kiểu đặt dấu cũ/mới không còn bị trừ oan (hoà = hòa, thuỷ = thủy).
+        - Gõ đúng một phần ("lấy, ăn": "lấy" đúng, "ăn" không có trong đáp án) -> báo "Đúng ý chính" và vẫn tính đúng.
+          Gõ sai hoàn toàn mới tính sai.
+        - LƯU Ý: app không biết từ đồng nghĩa. Nếu bạn gõ một nghĩa hợp lý nhưng chưa có trong ô Nghĩa của từ
+          đó thì vẫn bị chấm sai. Khi đó hãy bấm Sửa ở từ đó và thêm nghĩa vào ô Nghĩa (ngăn cách bằng dấu phẩy).
+   b) Tab "Tập viết nét" (trong Ôn từ vựng):
+        - Tự mở đúng TỪ ĐANG ÔN (từ đang hiện ở các chế độ ôn khác), không còn mở từ đầu danh sách.
+        - Hàng "Từ đang học" gợi ý tối đa 8 từ: từ đang ôn rồi tới các từ kế tiếp chưa thuộc. Bấm vào một chip
+          để tập từ đó. Nút "Từ tiếp theo" và "Bỏ qua" cũng đi theo danh sách gợi ý này.
+        - Bấm "Tập viết" ở một dòng trong Kho từ vựng vẫn mở đúng từ đó.
+   c) Chế độ mặc định của Tập viết nét là "Tự viết" (không có nét mờ). Ở chế độ này phần đề bài CHỈ hiện
+      pinyin + nghĩa tiếng Việt:
+        - Danh sách chọn từ và các chip gợi ý không hiện chữ Hán; các ô chữ hiện số 1, 2, ...
+        - Phần cấu tạo chữ/bộ thủ bị ẩn cho tới khi bạn viết xong chữ đó (viết xong thì chữ Hán được hé lộ).
+        - Nút "Xem đáp án": chưa nhớ thì bấm để chuyển sang "Xem mẫu" xem chữ và thứ tự nét.
+      Muốn xem chữ mẫu/đồ nét mờ thì bấm "Xem mẫu" hoặc "Đồ nét mờ" ở hàng chọn chế độ như cũ.
+   d) Dữ liệu, tiến độ, Hán Việt, file JSON: giữ nguyên, không cần làm gì thêm khi chuyển từ v6 sang v7.
+
+12) BẢN v8 - DÙNG TRÊN GITHUB PAGES + ĐỒNG BỘ MÁY TÍNH <-> ĐIỆN THOẠI (GITHUB GIST)
+   Mở app bằng một địa chỉ web https://<tên-tài-khoản>.github.io/hoc-tieng-trung/ trên cả máy tính và điện thoại.
+   Dữ liệu học (từ vựng, tiến độ, chuỗi ngày, bộ thủ, cài đặt) đồng bộ qua 1 Gist BÍ MẬT trên tài khoản GitHub của bạn.
+
+   Các file mới trong thư mục "V7 - Copy":
+     github-pages\            -> 5 file để đưa lên GitHub: index.html (app v8), manifest.webmanifest,
+                                 icon-192.png, icon-512.png, apple-touch-icon.png
+     chinese-vocab-edge\chinese-vocab-mastery-v8.html   -> bản v8 cho server máy tính (giống hệt index.html).
+                                 Nên xóa (hoặc chuyển đi) file v7 trong thư mục này.
+     chinese-vocab-edge\edge_tts_server.py              -> đã cập nhật (thêm --make-index, phục vụ tts_cache)
+     chinese-vocab-edge\tao_am_thanh_cho_github.bat     -> MỚI: tạo giọng Edge lưu sẵn cho điện thoại (mục F)
+
+   A. ĐƯA APP LÊN GITHUB PAGES (làm 1 lần, trên máy tính)
+     1. Đăng nhập github.com (chưa có thì Sign up, miễn phí).
+     2. Góc trên bên phải bấm "+" -> New repository.
+        - Repository name: hoc-tieng-trung   (chữ thường, không dấu, không khoảng trắng)
+        - Chọn Public. (GitHub Pages miễn phí cần repo Public. Trong repo chỉ có code app + bộ từ HSK,
+          KHÔNG có token hay tiến độ học của bạn.)
+        - Bấm Create repository.
+     3. Ở trang repo vừa tạo: bấm "uploading an existing file" (hoặc Add file -> Upload files),
+        kéo thả 5 file trong thư mục github-pages vào -> bấm Commit changes.
+     4. Settings (của repo) -> Pages -> mục "Build and deployment":
+        Source = Deploy from a branch, Branch = main, thư mục = / (root) -> Save.
+     5. Chờ 1-2 phút, tải lại trang Settings -> Pages: phía trên hiện link
+        https://<tên-tài-khoản>.github.io/hoc-tieng-trung/  -> mở thử, đặt dấu trang.
+
+   B. CHUYỂN DỮ LIỆU ĐANG HỌC SANG ĐỊA CHỈ MỚI (làm 1 lần, TRƯỚC khi bật đồng bộ)
+     Địa chỉ mới ban đầu chỉ có bộ từ mặc định, tiến độ trống.
+     - Ở http://127.0.0.1:5005/ (bản đang dùng):  Kho từ vựng -> Xuất JSON.
+     - Ở https://...github.io/hoc-tieng-trung/ trên máy tính:  Kho từ vựng -> Nhập JSON -> chọn file vừa xuất.
+
+   C. BẬT ĐỒNG BỘ
+     Máy tính (làm trước):
+     1. Mở app trên GitHub Pages -> bấm biểu tượng ĐÁM MÂY trên đầu trang
+        (hoặc Kho từ vựng -> khu Dữ liệu -> "Đồng bộ PC <-> điện thoại").
+     2. Bấm link "tạo token": GitHub mở trang tạo token (classic) đã tick sẵn quyền "gist".
+        - Expiration: chọn "No expiration" (hoặc 1 năm; hết hạn thì tạo token mới và dán lại).
+        - Kéo xuống cuối bấm "Generate token" -> bấm nút copy cạnh token (bắt đầu bằng ghp_).
+        - GitHub chỉ hiện token 1 lần: dán tạm vào chỗ riêng tư của bạn để lát dán sang điện thoại.
+     3. Dán token vào app -> Tên máy: "Máy tính" -> Kết nối.
+        App tạo Gist bí mật và đưa dữ liệu máy tính lên. Đám mây chuyển màu xanh có dấu ✓.
+     Điện thoại:
+     4. Mở https://<tên-tài-khoản>.github.io/hoc-tieng-trung/  (Chrome trên Android, Safari trên iPhone).
+     5. Bấm đám mây -> dán CÙNG token -> Tên máy: "Điện thoại" -> Kết nối
+        -> chọn "Dùng dữ liệu trên Gist cho máy này".
+     6. (Tùy chọn) Đưa app ra màn hình chính cho tiện:
+        - Android (Chrome): menu ⋮ -> "Thêm vào màn hình chính" / "Cài đặt ứng dụng".
+        - iPhone (Safari): nút Chia sẻ -> "Thêm vào MH chính".
+          LƯU Ý iPhone: app mở từ biểu tượng ngoài màn hình chính có bộ nhớ RIÊNG với Safari
+          -> mở nó lên, bấm đám mây, dán token, chọn "Dùng dữ liệu trên Gist" thêm 1 lần nữa.
+
+   D. ĐỒNG BỘ HOẠT ĐỘNG THẾ NÀO
+     - Tự đồng bộ khi: mở app; quay lại tab / cửa sổ app; có mạng lại; rời app (chuyển app khác, khóa màn hình);
+       và trong lúc học: ngừng thao tác ~20 giây thì đẩy lên (học liên tục thì tối đa 2 phút đẩy 1 lần).
+     - Biểu tượng đám mây trên đầu trang:
+         xám            = chưa bật đồng bộ
+         xanh có dấu ✓  = đã đồng bộ
+         cam, mũi tên lên = có thay đổi đang chờ đồng bộ
+         xám, mũi tên lên = đang mất mạng, có mạng lại sẽ tự đồng bộ
+         đang xoay      = đang đồng bộ
+         tam giác đỏ    = lỗi (bấm vào để xem lý do, ví dụ token hết hạn)
+     - Học trên CẢ HAI máy trước khi kịp đồng bộ (ví dụ điện thoại mất mạng): app GỘP, không ghi đè:
+         từ thêm / sửa / xóa ở mỗi máy đều được giữ; số câu đúng/sai cộng dồn; mức thuộc lấy theo lần học gần nhất;
+         lịch sử ngày học cộng lại và chuỗi ngày được tính lại.
+     - Được đồng bộ: từ vựng, tiến độ ôn tập / phát âm / viết, bộ thủ, chuỗi ngày, cài đặt chung
+       (chế độ ôn, cột hiển thị, tự đọc, tốc độ và giọng đọc...).
+       KHÔNG đồng bộ (riêng từng máy): sáng/tối, hiệu ứng âm thanh, chế độ giọng (Edge server / Edge lưu sẵn /
+       Trình duyệt), địa chỉ server.
+     - Bấm đám mây để: "Đồng bộ ngay"; bật/tắt tự động; đổi tên máy; ghi đè một chiều
+       (lấy Gist đè máy này / đưa máy này đè Gist); ngắt kết nối trên máy này.
+     - "Xóa tiến độ", "Mặc định", "Nhập JSON" ở một máy cũng sẽ được đồng bộ sang máy kia.
+     - SAO LƯU: Gist giữ lại MỌI phiên bản cũ. Muốn quay về bản cũ: bấm đám mây -> "Mở Gist trên GitHub"
+       -> Revisions -> chọn bản -> Raw -> Ctrl+S lưu thành file .json -> Kho từ vựng -> Nhập JSON.
+       Xuất JSON / Nhập JSON vẫn dùng như cũ.
+     - Bản chạy qua http://127.0.0.1:5005/ (v8) cũng có nút đồng bộ. Mỗi địa chỉ có bộ nhớ riêng nên được tính
+       như 1 "máy": muốn dùng cả hai thì bật đồng bộ ở đó (dán token, chọn "Dùng dữ liệu trên Gist").
+
+   E. GIỮ TOKEN AN TOÀN
+     - Token chỉ lưu trong trình duyệt của từng máy; không nằm trong file app, không có trong file Xuất JSON,
+       không được đưa lên repo.
+     - Quyền "gist" chỉ đọc/ghi được gist, không đụng tới repo, mật khẩu hay cài đặt tài khoản.
+     - Gist bí mật không hiện công khai, không tìm thấy qua tìm kiếm, nhưng AI CÓ ĐÚNG LINK vẫn xem được
+       -> đừng gửi link Gist cho người khác.
+     - Mất điện thoại / nghi lộ token: github.com -> ảnh đại diện -> Settings -> Developer settings
+       -> Personal access tokens -> Tokens (classic) -> xóa token đó, tạo token mới rồi dán lại ở các máy.
+     - Máy dùng chung / máy công cộng: dùng xong bấm đám mây -> "Ngắt kết nối trên máy này".
+
+   F. GIỌNG ĐỌC KHI MỞ APP TRÊN GITHUB PAGES
+     Kho từ vựng -> Cài đặt -> Giọng đọc mẫu có 3 chế độ (chọn riêng từng máy):
+       - Edge (server): như trước, cần chạy start_edge_tts.bat trên máy tính. Khi mở app từ GitHub Pages,
+         Chrome/Edge có thể hỏi quyền "truy cập thiết bị trong mạng cục bộ" -> chọn Cho phép.
+         Điện thoại không dùng được chế độ này.
+       - Edge lưu sẵn (mặc định khi mở trên GitHub Pages): phát file mp3 giọng Microsoft đã tạo sẵn trên máy tính
+         và đưa lên repo (cách làm ngay dưới). Từ nào chưa có file thì đọc bằng giọng trình duyệt.
+       - Trình duyệt: giọng tiếng Trung có sẵn của máy (Android: giọng Google; iPhone: Tingting/Lili...).
+     Tạo giọng Edge lưu sẵn (TÙY CHỌN - để điện thoại cũng nghe giọng Microsoft):
+       1. Cài GitHub Desktop (https://desktop.github.com), đăng nhập, File -> Clone repository
+          -> chọn hoc-tieng-trung -> chọn thư mục trên máy, ví dụ D:\6. NGOAI NGU\Chinese\HSK1\APP\hoc-tieng-trung
+       2. Trong app: Kho từ vựng -> Xuất JSON.
+       3. Kéo thả file JSON vừa xuất vào  tao_am_thanh_cho_github.bat  (thư mục chinese-vocab-edge).
+          Cần Internet; chờ chạy xong (vài phút, khoảng 800 file nhỏ ~10 KB).
+       4. Bat tự mở thư mục tts_cache: chép CẢ THƯ MỤC tts_cache vào thư mục repo ở bước 1 (cạnh index.html).
+       5. GitHub Desktop: ô Summary gõ "them am thanh" -> Commit to main -> Push origin.
+          Chờ 1-2 phút rồi tải lại app; Cài đặt -> Giọng đọc mẫu hiện "... âm lưu sẵn" là được.
+       Thêm từ mới thì lặp lại bước 2-5. Âm lưu sẵn chỉ có cho giọng Xiaoxiao ở tốc độ 0.85 / 0.6 / 0.5:
+       đổi thanh tốc độ hoặc chọn giọng khác thì các từ sẽ đọc bằng giọng trình duyệt.
+
+   G. CẬP NHẬT APP SAU NÀY
+     Có bản mới: thay file index.html trong repo (Add file -> Upload files -> kéo index.html mới -> Commit changes,
+     hoặc chép đè vào thư mục repo rồi Commit + Push bằng GitHub Desktop). Chờ 1-2 phút rồi tải lại trang.
+     Dữ liệu học không mất vì nằm trong trình duyệt và trong Gist.
