@@ -1,0 +1,2381 @@
+{
+  "app": "chinese-vocab-mastery",
+  "version": 1,
+  "exportedAt": "2026-12-17T07:16:57.467Z",
+  "vocab": [
+    {
+      "hanzi": "忍",
+      "pinyin": "rěn",
+      "hanviet": "Nhẫn",
+      "meaning": "nhẫn nại, kiên nhẫn",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "Lưỡi dao (刃） đâm vào tim （心） mà vẫn chịu đựng được là nhẫn （忍）",
+      "id": "umxohi1y9ceuj"
+    },
+    {
+      "hanzi": "酒",
+      "pinyin": "jiǔ",
+      "hanviet": "Tửu",
+      "meaning": "rượu",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "id": "umxiqrah3cu30"
+    },
+    {
+      "hanzi": "渴",
+      "pinyin": "kě",
+      "hanviet": "",
+      "meaning": "khát",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "id": "umxiq0ug6raly"
+    },
+    {
+      "hanzi": "进",
+      "pinyin": "jìn",
+      "hanviet": "Tiến",
+      "meaning": "tiến, vào, nhập",
+      "example": "你好，请进",
+      "examplePinyin": "nǐhǎo, qǐng jìn",
+      "exampleMeaning": "xin chào, mời vào",
+      "mnemonic": "",
+      "id": "umxipowueu5t2"
+    },
+    {
+      "hanzi": "清",
+      "pinyin": "qīng",
+      "hanviet": "Thanh",
+      "meaning": "thanh liêm, trong suốt",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "id": "umxipc5rx8u87"
+    },
+    {
+      "hanzi": "情",
+      "pinyin": "qíng",
+      "hanviet": "Tình",
+      "meaning": "tình cảm",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "Trái tim (忄) thanh (青) niên giàu tình cảm (情）",
+      "id": "umxip85mh7mqq"
+    },
+    {
+      "hanzi": "的",
+      "pinyin": "de",
+      "hanviet": "",
+      "meaning": "của... (trợ từ)",
+      "example": "我 的 爸爸",
+      "examplePinyin": "wǒ de bàba",
+      "exampleMeaning": "bố của tôi",
+      "mnemonic": "",
+      "id": "umxhc2uktyexc"
+    },
+    {
+      "hanzi": "哪里",
+      "pinyin": "nǎlǐ",
+      "hanviet": "",
+      "meaning": "ở đâu, chỗ nào? (= 哪儿）",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "id": "umxhbg9i5446p"
+    },
+    {
+      "hanzi": "那里",
+      "pinyin": "nàlǐ",
+      "hanviet": "",
+      "meaning": "chỗ kia, ở kia (= 那儿）",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "id": "umxhbd3p0er9e"
+    },
+    {
+      "hanzi": "那儿",
+      "pinyin": "nàr",
+      "hanviet": "",
+      "meaning": "chỗ kia, ở kia",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "id": "umxhb6rbpns53"
+    },
+    {
+      "hanzi": "这儿",
+      "pinyin": "zhèr",
+      "hanviet": "",
+      "meaning": "chỗ này, ở đây",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "id": "umxhb3a716fkd"
+    },
+    {
+      "hanzi": "对不起",
+      "pinyin": "duìbùqǐ",
+      "hanviet": "",
+      "meaning": "Xin lỗi!",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "id": "umxedwcgvcbfn"
+    },
+    {
+      "id": "umxbgrqnx6e76",
+      "hanzi": "再",
+      "pinyin": "zài",
+      "meaning": "Nữa, lại",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": "Tái"
+    },
+    {
+      "id": "umxbgjvq142ma",
+      "hanzi": "明",
+      "pinyin": "míng",
+      "meaning": "sáng",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": "Minh"
+    },
+    {
+      "id": "umxbgia89mn4f",
+      "hanzi": "日",
+      "pinyin": "rì",
+      "meaning": "Mặt trời",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": "Nhật"
+    },
+    {
+      "id": "umxbgggl5b5ru",
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "meaning": "trời",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": "Thiên"
+    },
+    {
+      "id": "umxbgeb661u63",
+      "hanzi": "信",
+      "pinyin": "xìn",
+      "meaning": "tin tưởng",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": "Tín"
+    },
+    {
+      "id": "umxbgdkkeeugr",
+      "hanzi": "取",
+      "pinyin": "qǔ",
+      "meaning": "lấy, rút",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": "Thủ"
+    },
+    {
+      "id": "umxbgconbm10r",
+      "hanzi": "银行",
+      "pinyin": "yínháng",
+      "meaning": "ngân hàng",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": "Ngân hàng"
+    },
+    {
+      "id": "umxbga4e4bohp",
+      "hanzi": "男",
+      "pinyin": "nán",
+      "meaning": "nam giới, đàn ông",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "đàn ông (男) thì điền (田）lực (力）",
+      "hanviet": "Nam"
+    },
+    {
+      "id": "umxbg835ajz4j",
+      "hanzi": "太",
+      "pinyin": "tài",
+      "meaning": "lắm, quá, rất",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": "Thái"
+    },
+    {
+      "id": "umxbg74i90185",
+      "hanzi": "难",
+      "pinyin": "nán",
+      "meaning": "khó",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "Tay (又) cố giữ một con chim nhỏ (隹) đang giãy giụa — giữ cho chặt thật khó (难).",
+      "hanviet": "Nan"
+    },
+    {
+      "id": "umxbg6jjd4f9a",
+      "hanzi": "语",
+      "pinyin": "yǔ",
+      "meaning": "ngữ, ngôn ngữ",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": "Ngữ"
+    },
+    {
+      "id": "umxbg4uh4b1le",
+      "hanzi": "汉",
+      "pinyin": "hàn",
+      "meaning": "Hán",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": "Hán"
+    },
+    {
+      "id": "umxbg3y4a97ip",
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "meaning": "...không?",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": "Ma"
+    },
+    {
+      "id": "umxbg3byj3l8m",
+      "hanzi": "忙",
+      "pinyin": "máng",
+      "meaning": "bận",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": "Mang"
+    },
+    {
+      "id": "umxbg1f5xkpcs",
+      "hanzi": "女",
+      "pinyin": "nǚ",
+      "meaning": "nữ, con gái",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": "Nữ"
+    },
+    {
+      "id": "umxbg0id8ybu4",
+      "hanzi": "马",
+      "pinyin": "mǎ",
+      "meaning": "con ngựa",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": "Mã"
+    },
+    {
+      "id": "umxbfzw78quc6",
+      "hanzi": "白",
+      "pinyin": "bái",
+      "meaning": "trắng, màu trắng",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": "Bạch"
+    },
+    {
+      "id": "umxbfyzk70f0n",
+      "hanzi": "八",
+      "pinyin": "bā",
+      "meaning": "số 8",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": "Bát"
+    },
+    {
+      "id": "umxbfod72czr7",
+      "hanzi": "哪儿",
+      "pinyin": "nǎr",
+      "meaning": "ở đâu? chỗ nào?",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": ""
+    },
+    {
+      "id": "umxbfngo3fqyv",
+      "hanzi": "哪",
+      "pinyin": "nǎ",
+      "meaning": "nào?",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "",
+      "hanviet": "Nả"
+    },
+    {
+      "id": "umxbflv08ilpn",
+      "hanzi": "校",
+      "pinyin": "xiào",
+      "meaning": "trường học, đối chiếu, kiểm tra",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "ngôi trường rợp bóng cây (mộc)",
+      "hanviet": "Hiệu"
+    },
+    {
+      "id": "umxbfjp2plhty",
+      "hanzi": "学校",
+      "pinyin": "xuéxiào",
+      "meaning": "trường học",
+      "example": "这是我学校， 学校很大",
+      "examplePinyin": "zhè shì wǒ xuéxiào, xuéxiào hěn dà",
+      "exampleMeaning": "đây là trường học của tôi, trường học rất to",
+      "mnemonic": "",
+      "hanviet": "Học hiệu"
+    },
+    {
+      "id": "d1",
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "meaning": "tôi, tớ, mình",
+      "example": "我是学生。",
+      "examplePinyin": "Wǒ shì xuésheng.",
+      "exampleMeaning": "Tôi là học sinh.",
+      "mnemonic": "Bàn tay 扌(thủ) đang cầm cây giáo 戈(qua) → “chính TÔI” tự giữ lấy mình. Nhớ: tay + giáo = tôi.",
+      "hanviet": "Ngã"
+    },
+    {
+      "id": "d2",
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "meaning": "bạn, anh, chị (ngôi thứ hai)",
+      "example": "你好吗？",
+      "examplePinyin": "Nǐ hǎo ma?",
+      "exampleMeaning": "Bạn có khỏe không?",
+      "mnemonic": "亻(người) + 尔(nhĩ – “ngươi”): người đang đứng trước mặt bạn → BẠN. 尔 đọc ěr, gần với nǐ.",
+      "hanviet": "Nễ"
+    },
+    {
+      "id": "d3",
+      "hanzi": "他",
+      "pinyin": "tā",
+      "meaning": "anh ấy, ông ấy",
+      "example": "他是我哥哥。",
+      "examplePinyin": "Tā shì wǒ gēge.",
+      "exampleMeaning": "Anh ấy là anh trai tôi.",
+      "mnemonic": "亻(người) + 也(cũng): “một người khác nữa” → ANH ẤY. 他 và 她 đọc giống hệt (tā), chỉ khác bộ: 亻 = nam/chung, 女 = nữ.",
+      "hanviet": "Tha"
+    },
+    {
+      "id": "d4",
+      "hanzi": "她",
+      "pinyin": "tā",
+      "meaning": "cô ấy, chị ấy",
+      "example": "她是老师。",
+      "examplePinyin": "Tā shì lǎoshī.",
+      "exampleMeaning": "Cô ấy là giáo viên.",
+      "mnemonic": "女(nữ) + 也: một người phụ nữ khác → CÔ ẤY. Nhớ: bộ 女 = nữ, đối chiếu với 他 (亻).",
+      "hanviet": "Tha"
+    },
+    {
+      "id": "d5",
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "meaning": "tốt, khỏe, hay",
+      "example": "今天天气很好。",
+      "examplePinyin": "Jīntiān tiānqì hěn hǎo.",
+      "exampleMeaning": "Hôm nay thời tiết rất đẹp.",
+      "mnemonic": "女(phụ nữ) + 子(đứa con): người mẹ ôm con là hình ảnh TỐT đẹp nhất.",
+      "hanviet": "Hảo"
+    },
+    {
+      "id": "d6",
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "meaning": "xin chào",
+      "example": "你好，我叫小明。",
+      "examplePinyin": "Nǐ hǎo, wǒ jiào Xiǎomíng.",
+      "exampleMeaning": "Xin chào, tôi tên là Tiểu Minh.",
+      "mnemonic": "你(bạn) + 好(tốt) = “chúc bạn tốt lành” → XIN CHÀO. Đọc nǐ hǎo (hai thanh 3 liền nhau, thực tế đọc “ní hǎo”).",
+      "hanviet": "Nễ hảo"
+    },
+    {
+      "id": "d7",
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "meaning": "cảm ơn",
+      "example": "谢谢你！",
+      "examplePinyin": "Xièxie nǐ!",
+      "exampleMeaning": "Cảm ơn bạn!",
+      "mnemonic": "讠(ngôn – lời nói) + 射(xạ – bắn): “bắn” ra lời tốt đẹp để CẢM ƠN. 射 đọc shè, gần với xiè. 射 = 身(thân) + 寸(tay).",
+      "unlearned": true,
+      "hanviet": "Tạ tạ"
+    },
+    {
+      "id": "d8",
+      "hanzi": "再见",
+      "pinyin": "zàijiàn",
+      "meaning": "tạm biệt",
+      "example": "老师，再见！",
+      "examplePinyin": "Lǎoshī, zàijiàn!",
+      "exampleMeaning": "Em chào thầy/cô ạ!",
+      "mnemonic": "再 = nét 一 đặt trên 冉 → “lại lần nữa”; 见 = mắt 目 đặt trên đôi chân 儿 → nhìn thấy/gặp. 再见 = “lại gặp nhau” → TẠM BIỆT.",
+      "hanviet": "Tái kiến"
+    },
+    {
+      "id": "d9",
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "meaning": "gặp, nhìn thấy",
+      "example": "明天见！",
+      "examplePinyin": "Míngtiān jiàn!",
+      "exampleMeaning": "Mai gặp lại nhé!",
+      "mnemonic": "Giản thể của 見: con mắt 目 đặt trên đôi chân 儿 → mắt chạy đến để NHÌN THẤY, GẶP.",
+      "hanviet": "Kiến"
+    },
+    {
+      "id": "d10",
+      "hanzi": "钱",
+      "pinyin": "qián",
+      "meaning": "tiền",
+      "example": "这个多少钱？",
+      "examplePinyin": "Zhège duōshao qián?",
+      "exampleMeaning": "Cái này bao nhiêu tiền?",
+      "mnemonic": "钅(kim – kim loại) + 戋(tiên – nhỏ, ít): những mẩu kim loại nhỏ = đồng xu → TIỀN. 戋 đọc jiān, gần với qián.",
+      "hanviet": "Tiền"
+    },
+    {
+      "id": "d11",
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "meaning": "nhà, gia đình",
+      "example": "我家有四口人。",
+      "examplePinyin": "Wǒ jiā yǒu sì kǒu rén.",
+      "exampleMeaning": "Nhà tôi có bốn người.",
+      "mnemonic": "宀(mái nhà) + 豕(con lợn): ngày xưa dưới mái nhà luôn có lợn nuôi → NHÀ, GIA ĐÌNH.",
+      "hanviet": "Gia"
+    },
+    {
+      "id": "d12",
+      "hanzi": "回",
+      "pinyin": "huí",
+      "meaning": "về, trở về",
+      "example": "我回家了。",
+      "examplePinyin": "Wǒ huí jiā le.",
+      "exampleMeaning": "Tôi về nhà rồi.",
+      "mnemonic": "Hình xoáy ốc cuộn vào trong (囗 bên ngoài, 口 bên trong): đi vòng rồi cuộn lại chỗ cũ → VỀ, TRỞ VỀ.",
+      "hanviet": "Hồi"
+    },
+    {
+      "id": "d13",
+      "hanzi": "去",
+      "pinyin": "qù",
+      "meaning": "đi",
+      "example": "你去哪儿？",
+      "examplePinyin": "Nǐ qù nǎr?",
+      "exampleMeaning": "Bạn đi đâu thế?",
+      "mnemonic": "土(đất) + 厶(tư – riêng): rời khỏi mảnh đất riêng của mình → ĐI. Phân biệt với 来 (đến).",
+      "hanviet": "Khứ"
+    },
+    {
+      "id": "d14",
+      "hanzi": "学",
+      "pinyin": "xué",
+      "meaning": "học",
+      "example": "我学汉语。",
+      "examplePinyin": "Wǒ xué Hànyǔ.",
+      "exampleMeaning": "Tôi học tiếng Hán.",
+      "mnemonic": "⺍ + 冖(mái che) + 子(đứa trẻ): đứa trẻ ngồi dưới mái nhà để HỌC. Nhớ cả hình 子 ở dưới cùng.",
+      "hanviet": "Học"
+    },
+    {
+      "id": "d15",
+      "hanzi": "学生",
+      "pinyin": "xuésheng",
+      "meaning": "học sinh, sinh viên",
+      "example": "我们都是学生。",
+      "examplePinyin": "Wǒmen dōu shì xuésheng.",
+      "exampleMeaning": "Chúng tôi đều là học sinh.",
+      "mnemonic": "学(học) + 生(sinh: mầm cây mọc lên từ đất): người đang “mọc mầm” tri thức → HỌC SINH.",
+      "unlearned": true,
+      "hanviet": "Học sinh"
+    },
+    {
+      "id": "d16",
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "meaning": "giáo viên, thầy cô",
+      "example": "王老师很好。",
+      "examplePinyin": "Wáng lǎoshī hěn hǎo.",
+      "exampleMeaning": "Thầy Vương rất tốt.",
+      "mnemonic": "老 = 耂 (người già tóc dài) + 匕: người lớn tuổi nhiều kinh nghiệm; 师 = thầy dạy. 老师 → THẦY/CÔ GIÁO.",
+      "hanviet": "Lão sư"
+    },
+    {
+      "id": "d17",
+      "hanzi": "爸爸",
+      "pinyin": "bàba",
+      "meaning": "bố, ba",
+      "example": "我爸爸是医生。",
+      "examplePinyin": "Wǒ bàba shì yīshēng.",
+      "exampleMeaning": "Bố tôi là bác sĩ.",
+      "mnemonic": "父(phụ – cha) ở trên + 巴(ba) ở dưới: 巴 gợi âm “bà” → tiếng gọi BỐ. Lặp hai lần như em bé gọi “ba-ba”.",
+      "hanviet": "Ba ba"
+    },
+    {
+      "id": "d18",
+      "hanzi": "妈妈",
+      "pinyin": "māma",
+      "meaning": "mẹ, má",
+      "example": "妈妈在家。",
+      "examplePinyin": "Māma zài jiā.",
+      "exampleMeaning": "Mẹ đang ở nhà.",
+      "mnemonic": "女(nữ) + 马(mã): người phụ nữ 女, 马 gợi âm “mā” (như “ma-ma”) → MẸ.",
+      "hanviet": "Má má"
+    },
+    {
+      "id": "d19",
+      "hanzi": "姐姐",
+      "pinyin": "jiějie",
+      "meaning": "chị gái",
+      "example": "我姐姐很漂亮。",
+      "examplePinyin": "Wǒ jiějie hěn piàoliang.",
+      "exampleMeaning": "Chị gái tôi rất xinh.",
+      "mnemonic": "女(nữ) + 且(thả): chị là người nữ 女 đi trước. 且 đọc qiě, gần với jiě.",
+      "hanviet": "Tỷ tỷ"
+    },
+    {
+      "id": "d20",
+      "hanzi": "哥哥",
+      "pinyin": "gēge",
+      "meaning": "anh trai",
+      "example": "哥哥喜欢喝茶。",
+      "examplePinyin": "Gēge xǐhuan hē chá.",
+      "exampleMeaning": "Anh trai thích uống trà.",
+      "mnemonic": "Hai chữ 可(khả – “có thể”) chồng lên nhau: người anh luôn “có thể” lo cho em, “khả” gấp đôi → ANH TRAI (gē).",
+      "hanviet": "Ca ca"
+    },
+    {
+      "id": "d21",
+      "hanzi": "弟弟",
+      "pinyin": "dìdi",
+      "meaning": "em trai",
+      "example": "弟弟八岁了。",
+      "examplePinyin": "Dìdi bā suì le.",
+      "exampleMeaning": "Em trai tám tuổi rồi.",
+      "mnemonic": "Hai chấm 丷 trên đầu + cây cung 弓 bên dưới: cậu em nhỏ vác cung chạy theo sau anh → EM TRAI (đệ).",
+      "hanviet": "Đệ đệ"
+    },
+    {
+      "id": "d22",
+      "hanzi": "妹妹",
+      "pinyin": "mèimei",
+      "meaning": "em gái",
+      "example": "我妹妹在学校。",
+      "examplePinyin": "Wǒ mèimei zài xuéxiào.",
+      "exampleMeaning": "Em gái tôi đang ở trường.",
+      "mnemonic": "女(nữ) + 未(vị – “chưa”): cô gái “chưa” lớn → EM GÁI. 未 đọc wèi, gần với mèi.",
+      "hanviet": "Muội muội"
+    },
+    {
+      "id": "d23",
+      "hanzi": "人",
+      "pinyin": "rén",
+      "meaning": "người",
+      "example": "他是中国人。",
+      "examplePinyin": "Tā shì Zhōngguó rén.",
+      "exampleMeaning": "Anh ấy là người Trung Quốc.",
+      "mnemonic": "Hình người đang bước đi với hai chân dạng ra → NGƯỜI.",
+      "hanviet": "Nhân"
+    },
+    {
+      "id": "d24",
+      "hanzi": "中国",
+      "pinyin": "Zhōngguó",
+      "meaning": "Trung Quốc",
+      "example": "我想去中国。",
+      "examplePinyin": "Wǒ xiǎng qù Zhōngguó.",
+      "exampleMeaning": "Tôi muốn đi Trung Quốc.",
+      "mnemonic": "中 = ô vuông 口 bị một nét 丨 xuyên giữa → “ở giữa”. 国 = 囗(đường biên giới) bao quanh 玉(ngọc) → đất nước quý như ngọc. 中国 = nước ở giữa.",
+      "unlearned": true,
+      "hanviet": "Trung Quốc"
+    },
+    {
+      "id": "d25",
+      "hanzi": "朋友",
+      "pinyin": "péngyou",
+      "meaning": "bạn bè, bạn",
+      "example": "他是我的好朋友。",
+      "examplePinyin": "Tā shì wǒ de hǎo péngyou.",
+      "exampleMeaning": "Anh ấy là bạn tốt của tôi.",
+      "mnemonic": "朋 = hai 月 đi cạnh nhau (hai người bên nhau); 友 = hai bàn tay (𠂇 + 又) nắm lấy nhau → BẠN BÈ.",
+      "unlearned": true,
+      "hanviet": "Bằng hữu"
+    },
+    {
+      "id": "d26",
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "meaning": "ăn",
+      "example": "你吃饭了吗？",
+      "examplePinyin": "Nǐ chī fàn le ma?",
+      "exampleMeaning": "Bạn ăn cơm chưa?",
+      "mnemonic": "口(miệng) + 乞(khất – xin): há miệng “xin” đồ ăn → ĂN. 乞 đọc qǐ, gần với chī.",
+      "unlearned": true,
+      "hanviet": "Cật"
+    },
+    {
+      "id": "d27",
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "meaning": "uống",
+      "example": "我想喝水。",
+      "examplePinyin": "Wǒ xiǎng hē shuǐ.",
+      "exampleMeaning": "Tôi muốn uống nước.",
+      "mnemonic": "口(miệng) + 曷(hạt): cái miệng đang nốc nước → UỐNG. 曷 đọc hé = 喝 hē.",
+      "hanviet": "Hát"
+    },
+    {
+      "id": "d28",
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "meaning": "nước",
+      "example": "请给我一杯水。",
+      "examplePinyin": "Qǐng gěi wǒ yì bēi shuǐ.",
+      "exampleMeaning": "Làm ơn cho tôi một cốc nước.",
+      "mnemonic": "Hình dòng nước chảy giữa hai bờ: nét giữa là dòng chính, các nét bên là gợn sóng → NƯỚC.",
+      "hanviet": "Thủy"
+    },
+    {
+      "id": "d29",
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "meaning": "trà, chè",
+      "example": "中国茶很好喝。",
+      "examplePinyin": "Zhōngguó chá hěn hǎo hē.",
+      "exampleMeaning": "Trà Trung Quốc rất ngon.",
+      "mnemonic": "艹(cỏ) ở trên, 人(người) ở giữa, 木(cây) ở dưới: con người ngồi giữa cỏ cây nhâm nhi TRÀ.",
+      "hanviet": "Trà"
+    },
+    {
+      "id": "d30",
+      "hanzi": "米饭",
+      "pinyin": "mǐfàn",
+      "meaning": "cơm",
+      "example": "我喜欢吃米饭。",
+      "examplePinyin": "Wǒ xǐhuan chī mǐfàn.",
+      "exampleMeaning": "Tôi thích ăn cơm.",
+      "mnemonic": "米 = bông lúa tỏa hạt ra bốn phía → GẠO. 饭 = 饣(thực – ăn) + 反(phản): đồ ăn nấu từ gạo → CƠM.",
+      "unlearned": true,
+      "hanviet": "Mễ phạn"
+    },
+    {
+      "id": "d31",
+      "hanzi": "爱",
+      "pinyin": "ài",
+      "meaning": "yêu",
+      "example": "我爱我的家。",
+      "examplePinyin": "Wǒ ài wǒ de jiā.",
+      "exampleMeaning": "Tôi yêu gia đình tôi.",
+      "mnemonic": "爫(bàn tay) + 冖(mái nhà) + 友(bạn): đưa người bạn 友 vào nhà dưới mái 冖 → YÊU. Bản phồn thể 愛 còn có 心 (tim) ở giữa; giản thể đã bỏ mất “trái tim”.",
+      "unlearned": true,
+      "hanviet": "Ái"
+    },
+    {
+      "id": "d32",
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "meaning": "thích",
+      "example": "你喜欢什么？",
+      "examplePinyin": "Nǐ xǐhuan shénme?",
+      "exampleMeaning": "Bạn thích gì?",
+      "mnemonic": "喜 = 壴(cái trống) + 口(miệng): vừa đánh trống vừa hát → VUI; 欢 = 又 + 欠(há miệng cười) → vui vẻ. 喜欢 = THÍCH.",
+      "unlearned": true,
+      "hanviet": "Hỷ hoan"
+    },
+    {
+      "id": "d33",
+      "hanzi": "是",
+      "pinyin": "shì",
+      "meaning": "là",
+      "example": "这是我的书。",
+      "examplePinyin": "Zhè shì wǒ de shū.",
+      "exampleMeaning": "Đây là sách của tôi.",
+      "mnemonic": "日(mặt trời) đặt trên 疋(bàn chân/đường đi): đúng như mặt trời ban ngày, rõ ràng không chối cãi → LÀ, ĐÚNG.",
+      "hanviet": "Thị"
+    },
+    {
+      "id": "d34",
+      "hanzi": "不",
+      "pinyin": "bù",
+      "meaning": "không",
+      "example": "我不是老师。",
+      "examplePinyin": "Wǒ bú shì lǎoshī.",
+      "exampleMeaning": "Tôi không phải giáo viên.",
+      "mnemonic": "Hình con chim bay vút lên trời (nét 一 là bầu trời), bay đi rồi thì “không” còn ở đó → KHÔNG.",
+      "hanviet": "Bất"
+    },
+    {
+      "id": "d35",
+      "hanzi": "大",
+      "pinyin": "dà",
+      "meaning": "to, lớn",
+      "example": "这个苹果很大。",
+      "examplePinyin": "Zhège píngguǒ hěn dà.",
+      "exampleMeaning": "Quả táo này rất to.",
+      "mnemonic": "Người 人 dang rộng hai tay (nét ngang 一) → TO, LỚN.",
+      "hanviet": "Đại"
+    },
+    {
+      "id": "d36",
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "meaning": "nhỏ, bé",
+      "example": "我的猫很小。",
+      "examplePinyin": "Wǒ de māo hěn xiǎo.",
+      "exampleMeaning": "Con mèo của tôi rất nhỏ.",
+      "mnemonic": "Nét sổ 丨 chẻ giữa, hai chấm hai bên như mẩu vụn bị tách ra → NHỎ.",
+      "hanviet": "Tiểu"
+    },
+    {
+      "id": "d37",
+      "hanzi": "一",
+      "pinyin": "yī",
+      "meaning": "một, số 1",
+      "example": "我有一个哥哥。",
+      "examplePinyin": "Wǒ yǒu yí ge gēge.",
+      "exampleMeaning": "Tôi có một anh trai.",
+      "mnemonic": "Một nét ngang duy nhất → số 1.",
+      "hanviet": "Nhất"
+    },
+    {
+      "id": "d38",
+      "hanzi": "三",
+      "pinyin": "sān",
+      "meaning": "ba, số 3",
+      "example": "我有三本书。",
+      "examplePinyin": "Wǒ yǒu sān běn shū.",
+      "exampleMeaning": "Tôi có ba quyển sách.",
+      "mnemonic": "Ba nét ngang chồng lên nhau → số 3.",
+      "hanviet": "Tam"
+    },
+    {
+      "id": "d39",
+      "hanzi": "书",
+      "pinyin": "shū",
+      "meaning": "sách",
+      "example": "我在看书。",
+      "examplePinyin": "Wǒ zài kàn shū.",
+      "exampleMeaning": "Tôi đang đọc sách.",
+      "mnemonic": "Giản thể của 書: ngòi bút viết ra chữ lên trang giấy → SÁCH, THƯ.",
+      "unlearned": true,
+      "hanviet": "Thư"
+    },
+    {
+      "id": "d40",
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "meaning": "nhìn, xem, đọc",
+      "example": "我喜欢看电影。",
+      "examplePinyin": "Wǒ xǐhuan kàn diànyǐng.",
+      "exampleMeaning": "Tôi thích xem phim.",
+      "mnemonic": "手(tay) đưa lên che phía trên 目(mắt): đưa tay che nắng để nhìn xa → NHÌN, XEM.",
+      "unlearned": true,
+      "hanviet": "Khán"
+    },
+    {
+      "id": "d41",
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "meaning": "nói",
+      "example": "你会说汉语吗？",
+      "examplePinyin": "Nǐ huì shuō Hànyǔ ma?",
+      "exampleMeaning": "Bạn biết nói tiếng Trung không?",
+      "mnemonic": "讠(ngôn – lời nói) + 兑(đoái – trao đổi): trao đổi bằng lời → NÓI.",
+      "unlearned": true,
+      "hanviet": "Thuyết"
+    },
+    {
+      "id": "d42",
+      "hanzi": "今天",
+      "pinyin": "jīntiān",
+      "meaning": "hôm nay",
+      "example": "今天是星期一。",
+      "examplePinyin": "Jīntiān shì xīngqīyī.",
+      "exampleMeaning": "Hôm nay là thứ Hai.",
+      "mnemonic": "今 = 人 (người) + 乛: cái mái trùm lên khoảnh khắc đang diễn ra → NAY; 天 = nét 一 trên 大 (bầu trời trên đầu người). 今天 = HÔM NAY.",
+      "hanviet": "Kim thiên"
+    },
+    {
+      "id": "d43",
+      "hanzi": "明天",
+      "pinyin": "míngtiān",
+      "meaning": "ngày mai",
+      "example": "明天我去北京。",
+      "examplePinyin": "Míngtiān wǒ qù Běijīng.",
+      "exampleMeaning": "Ngày mai tôi đi Bắc Kinh.",
+      "mnemonic": "明 = 日(mặt trời) + 月(mặt trăng): sáng rực cả ngày lẫn đêm → SÁNG; 明天 = “ngày sáng sắp tới” → NGÀY MAI.",
+      "hanviet": "Minh thiên"
+    },
+    {
+      "id": "d44",
+      "hanzi": "猫",
+      "pinyin": "māo",
+      "meaning": "con mèo",
+      "example": "我家有一只猫。",
+      "examplePinyin": "Wǒ jiā yǒu yì zhī māo.",
+      "exampleMeaning": "Nhà tôi có một con mèo.",
+      "mnemonic": "犭(khuyển – thú) + 苗(miêu): con thú kêu “miêu… meo” → MÈO. 苗 đọc miáo, gần với māo.",
+      "unlearned": true,
+      "hanviet": "Miêu"
+    },
+    {
+      "id": "d45",
+      "hanzi": "您",
+      "pinyin": "nín",
+      "meaning": "ông, bà, ngài (cách gọi lịch sự của 你)",
+      "example": "老师，您好！",
+      "examplePinyin": "Lǎoshī, nín hǎo!",
+      "exampleMeaning": "Chào thầy/cô ạ!",
+      "mnemonic": "你(bạn) + 心(tim): “bạn” nói bằng cả tấm lòng → cách gọi KÍNH TRỌNG (ngài, ông, bà).",
+      "hanviet": "Nâm"
+    },
+    {
+      "id": "d46",
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "meaning": "gì, cái gì",
+      "example": "这是什么？",
+      "examplePinyin": "Zhè shì shénme?",
+      "exampleMeaning": "Đây là cái gì?",
+      "mnemonic": "什 = 亻(người) + 十(mười): “cả chục thứ” trước mặt người nên hỏi “cái nào?”; 么 là hậu tố nhỏ. 什么 = GÌ, CÁI GÌ.",
+      "unlearned": true,
+      "hanviet": "Thậm ma"
+    },
+    {
+      "id": "d47",
+      "hanzi": "名字",
+      "pinyin": "míngzi",
+      "meaning": "tên",
+      "example": "她的名字很漂亮。",
+      "examplePinyin": "Tā de míngzi hěn piàoliang.",
+      "exampleMeaning": "Tên của cô ấy rất đẹp.",
+      "mnemonic": "名 = 夕(buổi tối) + 口(miệng): đêm tối không thấy mặt, phải há miệng gọi TÊN. 字 = 宀(mái nhà) + 子(con): con trong nhà được đặt tên chữ.",
+      "unlearned": true,
+      "hanviet": "Danh tự"
+    },
+    {
+      "id": "d48",
+      "hanzi": "谁",
+      "pinyin": "shéi",
+      "meaning": "ai",
+      "example": "他是谁？",
+      "examplePinyin": "Tā shì shéi?",
+      "exampleMeaning": "Anh ấy là ai?",
+      "mnemonic": "讠(lời nói) + 隹(chim đuôi ngắn): nghe tiếng chim hót mà không thấy ai, cất lời hỏi “AI đó?”. 隹 đọc zhuī, gần với shéi.",
+      "unlearned": true,
+      "hanviet": "Thùy"
+    },
+    {
+      "id": "d49",
+      "hanzi": "汉语",
+      "pinyin": "Hànyǔ",
+      "meaning": "tiếng Hán, tiếng Trung",
+      "example": "我会说汉语。",
+      "examplePinyin": "Wǒ huì shuō Hànyǔ.",
+      "exampleMeaning": "Tôi biết nói tiếng Trung.",
+      "mnemonic": "汉 = 氵(nước) + 又: sông Hán → người Hán. 语 = 讠(lời nói) + 吾(ngô – “tôi”): lời của “tôi”. 汉语 = ngôn ngữ của người Hán = TIẾNG TRUNG.",
+      "unlearned": true,
+      "hanviet": "Hán ngữ"
+    },
+    {
+      "id": "d50",
+      "hanzi": "国",
+      "pinyin": "guó",
+      "meaning": "nước, quốc gia",
+      "example": "你是哪国人？",
+      "examplePinyin": "Nǐ shì nǎ guó rén?",
+      "exampleMeaning": "Bạn là người nước nào?",
+      "mnemonic": "囗(đường biên giới) bao quanh 玉(ngọc): đất nước là báu vật được che chở → QUỐC GIA, NƯỚC.",
+      "unlearned": true,
+      "hanviet": "Quốc"
+    },
+    {
+      "id": "d51",
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "meaning": "có",
+      "example": "你有汉语名字吗？",
+      "examplePinyin": "Nǐ yǒu Hànyǔ míngzi ma?",
+      "exampleMeaning": "Bạn có tên tiếng Trung không?",
+      "mnemonic": "𠂇(bàn tay) cầm miếng thịt ⺼ (月): trong tay đang có miếng thịt → CÓ.",
+      "unlearned": true,
+      "hanviet": "Hữu"
+    },
+    {
+      "id": "d52",
+      "hanzi": "口",
+      "pinyin": "kǒu",
+      "meaning": "miệng; (lượng từ) người trong gia đình",
+      "example": "你家有几口人？",
+      "examplePinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+      "exampleMeaning": "Nhà bạn có mấy người?",
+      "mnemonic": "Hình cái miệng há ra. Cũng là lượng từ đếm số người trong gia đình (几口人).",
+      "hanviet": "Khẩu"
+    },
+    {
+      "id": "d53",
+      "hanzi": "岁",
+      "pinyin": "suì",
+      "meaning": "tuổi",
+      "example": "她今年四岁了。",
+      "examplePinyin": "Tā jīnnián sì suì le.",
+      "exampleMeaning": "Năm nay bé bốn tuổi rồi.",
+      "mnemonic": "山(núi) + 夕(buổi chiều tối): bao nhiêu mùa núi, bao nhiêu buổi tối trôi qua → TUỔI.",
+      "unlearned": true,
+      "hanviet": "Tuế"
+    },
+    {
+      "id": "d54",
+      "hanzi": "多",
+      "pinyin": "duō",
+      "meaning": "nhiều; bao nhiêu (hỏi mức độ)",
+      "example": "你多大了？",
+      "examplePinyin": "Nǐ duō dà le?",
+      "exampleMeaning": "Bạn bao nhiêu tuổi rồi?",
+      "mnemonic": "Hai chữ 夕(buổi tối) chồng lên nhau: bao nhiêu đêm chất đống → NHIỀU.",
+      "unlearned": true,
+      "hanviet": "Đa"
+    },
+    {
+      "id": "d55",
+      "hanzi": "二",
+      "pinyin": "èr",
+      "meaning": "hai, số 2",
+      "example": "今天是二月二号。",
+      "examplePinyin": "Jīntiān shì èr yuè èr hào.",
+      "exampleMeaning": "Hôm nay là ngày 2 tháng 2.",
+      "mnemonic": "Hai nét ngang song song → số 2.",
+      "hanviet": "Nhị"
+    },
+    {
+      "id": "d56",
+      "hanzi": "四",
+      "pinyin": "sì",
+      "meaning": "bốn, số 4",
+      "example": "他有四个朋友。",
+      "examplePinyin": "Tā yǒu sì ge péngyou.",
+      "exampleMeaning": "Anh ấy có bốn người bạn.",
+      "mnemonic": "Hình bốn bức tường 囗 bao quanh một người 儿 ở trong → số 4 (bốn phía).",
+      "hanviet": "Tứ"
+    },
+    {
+      "id": "d57",
+      "hanzi": "五",
+      "pinyin": "wǔ",
+      "meaning": "năm, số 5",
+      "example": "我五点去学校。",
+      "examplePinyin": "Wǒ wǔ diǎn qù xuéxiào.",
+      "exampleMeaning": "Tôi đi đến trường lúc 5 giờ.",
+      "mnemonic": "Trên và dưới là hai nét ngang như trời và đất, giữa là các nét giao nhau gợi ngũ hành (kim, mộc, thủy, hỏa, thổ) → số 5.",
+      "hanviet": "Ngũ"
+    },
+    {
+      "id": "d58",
+      "hanzi": "十",
+      "pinyin": "shí",
+      "meaning": "mười, số 10",
+      "example": "现在十点。",
+      "examplePinyin": "Xiànzài shí diǎn.",
+      "exampleMeaning": "Bây giờ là 10 giờ.",
+      "mnemonic": "Nét ngang cắt nét sổ thành dấu cộng (+) → số 10.",
+      "hanviet": "Thập"
+    },
+    {
+      "id": "d59",
+      "hanzi": "会",
+      "pinyin": "huì",
+      "meaning": "biết, có thể (khả năng có được nhờ học)",
+      "example": "你会做中国菜吗？",
+      "examplePinyin": "Nǐ huì zuò Zhōngguó cài ma?",
+      "exampleMeaning": "Bạn biết nấu món Trung Quốc không?",
+      "mnemonic": "人(người) + 云(vân – mây, “nói”): mọi người tụ lại trò chuyện → HỌP; nhờ học mà BIẾT (会 = biết, có thể).",
+      "unlearned": true,
+      "hanviet": "Hội"
+    },
+    {
+      "id": "d60",
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "meaning": "món ăn, rau",
+      "example": "我想吃中国菜。",
+      "examplePinyin": "Wǒ xiǎng chī Zhōngguó cài.",
+      "exampleMeaning": "Tôi muốn ăn món Trung Quốc.",
+      "mnemonic": "艹(cỏ) + 采(thái – hái): hái cỏ cây về ăn → RAU, MÓN ĂN. 采 đọc cǎi, gần với cài.",
+      "unlearned": true,
+      "hanviet": "Thái"
+    },
+    {
+      "id": "d61",
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "meaning": "rất",
+      "example": "她很漂亮。",
+      "examplePinyin": "Tā hěn piàoliang.",
+      "exampleMeaning": "Cô ấy rất xinh.",
+      "mnemonic": "彳(bước chân) + 艮(cấn – dừng, vững): đi một bước vững chắc, hết mức → RẤT. Nhớ: 很 đứng trước tính từ (很好).",
+      "hanviet": "Ngận"
+    },
+    {
+      "id": "d62",
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "meaning": "làm, nấu",
+      "example": "我妈妈会做中国菜。",
+      "examplePinyin": "Wǒ māma huì zuò Zhōngguó cài.",
+      "exampleMeaning": "Mẹ tôi biết nấu món Trung Quốc.",
+      "mnemonic": "亻(người) + 故(cố – việc, cớ sự): người tạo ra sự việc → LÀM. 做 và 作 đều đọc zuò, bộ 亻 chung.",
+      "unlearned": true,
+      "hanviet": "Tố"
+    },
+    {
+      "id": "d63",
+      "hanzi": "写",
+      "pinyin": "xiě",
+      "meaning": "viết",
+      "example": "我会写我的名字。",
+      "examplePinyin": "Wǒ huì xiě wǒ de míngzi.",
+      "exampleMeaning": "Tôi biết viết tên của tôi.",
+      "mnemonic": "冖(mái che) + 与(dữ – cho): ngồi dưới mái nhà dùng bút “cho ra” từng nét chữ → VIẾT.",
+      "unlearned": true,
+      "hanviet": "Tả"
+    },
+    {
+      "id": "d64",
+      "hanzi": "字",
+      "pinyin": "zì",
+      "meaning": "chữ",
+      "example": "这个字怎么写？",
+      "examplePinyin": "Zhège zì zěnme xiě?",
+      "exampleMeaning": "Chữ này viết thế nào?",
+      "mnemonic": "宀(mái nhà) + 子(đứa trẻ): đứa trẻ ngồi trong nhà học CHỮ.",
+      "unlearned": true,
+      "hanviet": "Tự"
+    },
+    {
+      "id": "d65",
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "meaning": "mời, xin (lịch sự)",
+      "example": "请喝茶。",
+      "examplePinyin": "Qǐng hē chá.",
+      "exampleMeaning": "Mời uống trà.",
+      "mnemonic": "讠(lời nói) + 青(thanh – xanh): lời nói “trong xanh”, lịch sự → MỜI, XIN. 青 đọc qīng, gần với qǐng.",
+      "hanviet": "Thỉnh"
+    },
+    {
+      "id": "d66",
+      "hanzi": "问",
+      "pinyin": "wèn",
+      "meaning": "hỏi",
+      "example": "请问，今天几号？",
+      "examplePinyin": "Qǐngwèn, jīntiān jǐ hào?",
+      "exampleMeaning": "Xin hỏi, hôm nay là ngày mấy?",
+      "mnemonic": "门(cửa) + 口(miệng): đứng ngoài cửa mở miệng gõ cửa hỏi → HỎI.",
+      "unlearned": true,
+      "hanviet": "Vấn"
+    },
+    {
+      "id": "d67",
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "meaning": "tháng; mặt trăng",
+      "example": "明天是十月五号。",
+      "examplePinyin": "Míngtiān shì shí yuè wǔ hào.",
+      "exampleMeaning": "Ngày mai là ngày 5 tháng 10.",
+      "mnemonic": "Hình vầng trăng khuyết, hai nét bên trong là vệt mờ trên mặt trăng → TRĂNG; cũng là THÁNG.",
+      "unlearned": true,
+      "hanviet": "Nguyệt"
+    },
+    {
+      "id": "d68",
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "meaning": "muốn; nhớ; nghĩ",
+      "example": "你想去哪儿？",
+      "examplePinyin": "Nǐ xiǎng qù nǎr?",
+      "exampleMeaning": "Bạn muốn đi đâu?",
+      "mnemonic": "相(tương – nhìn nhau) + 心(tim): “nhìn” bằng trái tim → NHỚ, NGHĨ, MUỐN.",
+      "unlearned": true,
+      "hanviet": "Tưởng"
+    },
+    {
+      "id": "d69",
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "meaning": "mua",
+      "example": "你想买什么？",
+      "examplePinyin": "Nǐ xiǎng mǎi shénme?",
+      "exampleMeaning": "Bạn muốn mua gì?",
+      "mnemonic": "Giản thể của 買 (lưới 网 vớt 贝 – vỏ sò, tiền xưa): đi MUA là “vớt” hàng bằng tiền. Phân biệt: 卖 (bán) = 十 + 买 (thêm 十 ở trên).",
+      "unlearned": true,
+      "hanviet": "Mãi"
+    },
+    {
+      "id": "d70",
+      "hanzi": "个",
+      "pinyin": "gè",
+      "meaning": "cái, con, người (lượng từ thông dụng nhất)",
+      "example": "那个人是谁？",
+      "examplePinyin": "Nàge rén shì shéi?",
+      "exampleMeaning": "Người kia là ai?",
+      "mnemonic": "人(người) + một nét 丨: đếm từng cá nhân, từng cái → lượng từ CÁI, CON, NGƯỜI.",
+      "unlearned": true,
+      "hanviet": "Cá"
+    },
+    {
+      "id": "d71",
+      "hanzi": "狗",
+      "pinyin": "gǒu",
+      "meaning": "con chó",
+      "example": "你家有狗吗？",
+      "examplePinyin": "Nǐ jiā yǒu gǒu ma?",
+      "exampleMeaning": "Nhà bạn có chó không?",
+      "mnemonic": "犭(khuyển – thú) + 句(cú – câu): con thú sủa từng “câu” gâu gâu → CHÓ. 句 đọc jù, gần với gǒu.",
+      "unlearned": true,
+      "hanviet": "Cẩu"
+    },
+    {
+      "id": "d72",
+      "hanzi": "在",
+      "pinyin": "zài",
+      "meaning": "ở, tại; đang",
+      "example": "我在家。",
+      "examplePinyin": "Wǒ zài jiā.",
+      "exampleMeaning": "Tôi ở nhà.",
+      "mnemonic": "才(tài) + 土(đất): đứng vững trên mặt đất 土 → Ở, TẠI.",
+      "unlearned": true,
+      "hanviet": "Tại"
+    },
+    {
+      "id": "d73",
+      "hanzi": "工作",
+      "pinyin": "gōngzuò",
+      "meaning": "làm việc; công việc",
+      "example": "你在哪儿工作？",
+      "examplePinyin": "Nǐ zài nǎr gōngzuò?",
+      "exampleMeaning": "Bạn làm việc ở đâu?",
+      "mnemonic": "工 = hình cây thước của người thợ; 作 = 亻(người) + 乍(sạ – bắt đầu): người bắt tay làm. 工作 = thợ + làm = LÀM VIỆC, CÔNG VIỆC.",
+      "unlearned": true,
+      "hanviet": "Công tác"
+    },
+    {
+      "id": "d74",
+      "hanzi": "医生",
+      "pinyin": "yīshēng",
+      "meaning": "bác sĩ",
+      "example": "他是医生。",
+      "examplePinyin": "Tā shì yīshēng.",
+      "exampleMeaning": "Anh ấy là bác sĩ.",
+      "mnemonic": "医 = 匸(cái hộp) đựng 矢(mũi tên, kim châm): hộp dụng cụ chữa bệnh; 生 = sinh (cứu sống). 医生 = người chữa bệnh → BÁC SĨ.",
+      "unlearned": true,
+      "hanviet": "Y sinh"
+    },
+    {
+      "id": "d75",
+      "hanzi": "医院",
+      "pinyin": "yīyuàn",
+      "meaning": "bệnh viện",
+      "example": "他在医院。",
+      "examplePinyin": "Tā zài yīyuàn.",
+      "exampleMeaning": "Ông ấy ở bệnh viện.",
+      "mnemonic": "医(chữa bệnh) + 院 (阝 khu đất + 完 hoàn – trọn vẹn): khu khép kín chuyên chữa bệnh → BỆNH VIỆN.",
+      "unlearned": true,
+      "hanviet": "Y viện"
+    },
+    {
+      "id": "d76",
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "meaning": "trên, phía trên; lên",
+      "example": "书在桌子上。",
+      "examplePinyin": "Shū zài zhuōzi shang.",
+      "exampleMeaning": "Sách ở trên bàn.",
+      "mnemonic": "Nét ngang 一 là mặt đất, 卜 đặt phía TRÊN nó → TRÊN. Đối lập 下: 卜 nằm phía dưới nét ngang.",
+      "unlearned": true,
+      "hanviet": "Thượng"
+    },
+    {
+      "id": "d77",
+      "hanzi": "电脑",
+      "pinyin": "diànnǎo",
+      "meaning": "máy vi tính",
+      "example": "我的电脑很小。",
+      "examplePinyin": "Wǒ de diànnǎo hěn xiǎo.",
+      "exampleMeaning": "Máy tính của tôi rất nhỏ.",
+      "mnemonic": "电 = 曰 + 乚: tia chớp từ đám mây → ĐIỆN. 脑 = ⺼(thịt, cơ thể) + 亠 + 凶: phần thịt trong đầu → NÃO. 电脑 = “bộ não điện” = MÁY TÍNH.",
+      "unlearned": true,
+      "hanviet": "Điện não"
+    },
+    {
+      "id": "d78",
+      "hanzi": "能",
+      "pinyin": "néng",
+      "meaning": "có thể, được",
+      "example": "明天下午我能去商店。",
+      "examplePinyin": "Míngtiān xiàwǔ wǒ néng qù shāngdiàn.",
+      "exampleMeaning": "Chiều mai tôi có thể đến cửa hàng.",
+      "mnemonic": "Hình con gấu: 厶(đầu) + ⺼(thân) + 匕匕(hai chân vuốt) → gấu khỏe, làm được nhiều việc → CÓ THỂ, NĂNG LỰC.",
+      "unlearned": true,
+      "hanviet": "Năng"
+    },
+    {
+      "id": "d79",
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "meaning": "ngồi; đi (bằng phương tiện)",
+      "example": "请坐！",
+      "examplePinyin": "Qǐng zuò!",
+      "exampleMeaning": "Mời ngồi!",
+      "mnemonic": "Hai người 从 cùng ngồi trên mặt đất 土 → NGỒI.",
+      "hanviet": "Tọa"
+    },
+    {
+      "id": "d80",
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "meaning": "bây giờ, hiện tại",
+      "example": "现在你在哪儿？",
+      "examplePinyin": "Xiànzài nǐ zài nǎr?",
+      "exampleMeaning": "Bây giờ bạn đang ở đâu?",
+      "mnemonic": "现 = 王(ngọc) + 见(nhìn thấy): ngọc hiện ra trước mắt → HIỆN; 在 = tại. 现在 = “đang hiện ra ngay đây” → BÂY GIỜ.",
+      "unlearned": true,
+      "hanviet": "Hiện tại"
+    },
+    {
+      "id": "d81",
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "meaning": "giờ (chỉ thời gian); chấm, điểm",
+      "example": "现在九点。",
+      "examplePinyin": "Xiànzài jiǔ diǎn.",
+      "exampleMeaning": "Bây giờ là 9 giờ.",
+      "mnemonic": "占(chiếm) + 灬(lửa): một đốm lửa nhỏ → CHẤM, ĐIỂM; dùng chỉ GIỜ (điểm giờ).",
+      "unlearned": true,
+      "hanviet": "Điểm"
+    },
+    {
+      "id": "d82",
+      "hanzi": "分",
+      "pinyin": "fēn",
+      "meaning": "phút; chia",
+      "example": "现在十点十分。",
+      "examplePinyin": "Xiànzài shí diǎn shí fēn.",
+      "exampleMeaning": "Bây giờ là 10 giờ 10 phút.",
+      "mnemonic": "八(chia ra) + 刀(dao): dùng dao cắt đôi → CHIA; một giờ được chia nhỏ thành các PHÚT.",
+      "unlearned": true,
+      "hanviet": "Phân"
+    },
+    {
+      "id": "d83",
+      "hanzi": "住",
+      "pinyin": "zhù",
+      "meaning": "ở (cư trú), sống",
+      "example": "你想在北京住几天？",
+      "examplePinyin": "Nǐ xiǎng zài Běijīng zhù jǐ tiān?",
+      "exampleMeaning": "Bạn muốn ở Bắc Kinh mấy ngày?",
+      "mnemonic": "亻(người) + 主(chủ): người chủ ở lại trong nhà → Ở, SỐNG. 主 đọc zhǔ, gần với zhù.",
+      "unlearned": true,
+      "hanviet": "Trú"
+    },
+    {
+      "id": "d84",
+      "hanzi": "北京",
+      "pinyin": "Běijīng",
+      "meaning": "Bắc Kinh (thủ đô Trung Quốc)",
+      "example": "我星期一去北京。",
+      "examplePinyin": "Wǒ xīngqīyī qù Běijīng.",
+      "exampleMeaning": "Thứ Hai tôi đi Bắc Kinh.",
+      "mnemonic": "北 = hai người quay lưng vào nhau (丬 + 匕) → hướng BẮC. 京 = mái 亠 + 口 + 小: tòa nhà cao trên gò → kinh đô. 北京 = kinh đô phương Bắc.",
+      "unlearned": true,
+      "hanviet": "Bắc Kinh"
+    },
+    {
+      "id": "d85",
+      "hanzi": "天气",
+      "pinyin": "tiānqì",
+      "meaning": "thời tiết",
+      "example": "明天天气怎么样？",
+      "examplePinyin": "Míngtiān tiānqì zěnmeyàng?",
+      "exampleMeaning": "Thời tiết ngày mai thế nào?",
+      "mnemonic": "天 = trời (一 trên 大); 气 = những luồng hơi bay lên. 天气 = “hơi thở của trời” → THỜI TIẾT.",
+      "unlearned": true,
+      "hanviet": "Thiên khí"
+    },
+    {
+      "id": "d86",
+      "hanzi": "热",
+      "pinyin": "rè",
+      "meaning": "nóng",
+      "example": "昨天北京太热了。",
+      "examplePinyin": "Zuótiān Běijīng tài rè le.",
+      "exampleMeaning": "Hôm qua Bắc Kinh nóng quá.",
+      "mnemonic": "执(chấp – cầm, nắm) + 灬(lửa): cầm trên lửa → NÓNG.",
+      "unlearned": true,
+      "hanviet": "Nhiệt"
+    },
+    {
+      "id": "d87",
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "meaning": "lạnh",
+      "example": "今天很冷。",
+      "examplePinyin": "Jīntiān hěn lěng.",
+      "exampleMeaning": "Hôm nay rất lạnh.",
+      "mnemonic": "冫(băng) + 令(lệnh): băng giá “ra lệnh” cho bạn run lên → LẠNH. 令 đọc lìng, gần với lěng.",
+      "unlearned": true,
+      "hanviet": "Lãnh"
+    },
+    {
+      "id": "d88",
+      "hanzi": "雨",
+      "pinyin": "yǔ",
+      "meaning": "mưa",
+      "example": "今天的雨很大。",
+      "examplePinyin": "Jīntiān de yǔ hěn dà.",
+      "exampleMeaning": "Cơn mưa hôm nay rất to.",
+      "mnemonic": "Hình bầu trời (một nét ngang), đám mây 冂 và những giọt nước rơi xuống → MƯA.",
+      "unlearned": true,
+      "hanviet": "Vũ"
+    },
+    {
+      "id": "d89",
+      "hanzi": "来",
+      "pinyin": "lái",
+      "meaning": "đến, tới",
+      "example": "你什么时候来？",
+      "examplePinyin": "Nǐ shénme shíhou lái?",
+      "exampleMeaning": "Khi nào bạn đến?",
+      "mnemonic": "Cây lúa 木 với hạt rơi hai bên 丷: mùa gặt “đến” → ĐẾN, TỚI. Cặp đối: 来 (đến) ↔ 去 (đi).",
+      "unlearned": true,
+      "hanviet": "Lai"
+    },
+    {
+      "id": "d90",
+      "hanzi": "也",
+      "pinyin": "yě",
+      "meaning": "cũng",
+      "example": "我也是学生。",
+      "examplePinyin": "Wǒ yě shì xuésheng.",
+      "exampleMeaning": "Tôi cũng là học sinh.",
+      "mnemonic": "也 nằm trong 他 và 她: “cũng là một người khác nữa” → CŨNG. Nhớ: thêm 也 vào bên cạnh 亻 hoặc 女 là có người thứ hai.",
+      "unlearned": true,
+      "hanviet": "Dã"
+    },
+    {
+      "id": "d91",
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "meaning": "nghe",
+      "example": "我喜欢听音乐。",
+      "examplePinyin": "Wǒ xǐhuan tīng yīnyuè.",
+      "exampleMeaning": "Tôi thích nghe nhạc.",
+      "mnemonic": "口(miệng nói) + 斤(cân, rìu): lời nói “nặng ký” chạm vào tai → NGHE. (Phồn thể 聽 có 耳 – tai; giản thể thay bằng 口 + 斤.)",
+      "unlearned": true,
+      "hanviet": "Thính"
+    },
+    {
+      "id": "d92",
+      "hanzi": "睡觉",
+      "pinyin": "shuìjiào",
+      "meaning": "ngủ",
+      "example": "我在睡觉呢。",
+      "examplePinyin": "Wǒ zài shuìjiào ne.",
+      "exampleMeaning": "Tôi đang ngủ.",
+      "mnemonic": "睡 = 目(mắt) + 垂(thùy – rủ xuống): mí mắt rủ xuống → NGỦ. 觉 giống 学 ở nửa trên, thay 子 bằng 见: “thấy” + cảm nhận; trong 睡觉 đọc jiào = giấc ngủ.",
+      "unlearned": true,
+      "hanviet": "Thụy giáo"
+    },
+    {
+      "id": "d93",
+      "hanzi": "电视",
+      "pinyin": "diànshì",
+      "meaning": "tivi",
+      "example": "我在家看电视。",
+      "examplePinyin": "Wǒ zài jiā kàn diànshì.",
+      "exampleMeaning": "Tôi xem tivi ở nhà.",
+      "mnemonic": "电(điện) + 视 (礻 + 见: bày ra để nhìn): nhìn qua điện → TIVI.",
+      "unlearned": true,
+      "hanviet": "Điện thị"
+    },
+    {
+      "id": "d94",
+      "hanzi": "苹果",
+      "pinyin": "píngguǒ",
+      "meaning": "táo, quả táo",
+      "example": "我喜欢吃苹果。",
+      "examplePinyin": "Wǒ xǐhuan chī píngguǒ.",
+      "exampleMeaning": "Tôi thích ăn táo.",
+      "mnemonic": "苹 = 艹(cây cỏ) + 平(bình – phẳng, đều); 果 = 田(quả tròn) nằm trên 木(cây). 苹果 = quả tròn đều trên cây → TÁO.",
+      "unlearned": true,
+      "hanviet": "Bình quả"
+    },
+    {
+      "id": "d95",
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "meaning": "đây",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "辶(bước đi) + 文: bước chân dừng ở chỗ “này” → ĐÂY. Cặp đối: 这 zhè (đây) ↔ 那 nà (kia).",
+      "hanviet": "Giá"
+    },
+    {
+      "id": "d96",
+      "hanzi": "那",
+      "pinyin": "nà",
+      "meaning": "kia",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "冄 + 阝(ấp – làng): chỉ tay về ngôi làng 阝 ở đằng xa → KIA. Phân biệt: 这 (đây, gần) ↔ 那 (kia, xa).",
+      "hanviet": "Na"
+    },
+    {
+      "id": "d97",
+      "hanzi": "几",
+      "pinyin": "jǐ",
+      "meaning": "mấy?",
+      "example": "今天星期几？",
+      "examplePinyin": "jīntiān xīngqī jǐ?",
+      "exampleMeaning": "hôm nay là thứ mấy?",
+      "mnemonic": "Hình chiếc bàn nhỏ có hai chân (bộ 几 – kỷ). Trên bàn nhỏ chỉ có ít đồ nên hỏi “MẤY?” (số nhỏ, dưới 10).",
+      "hanviet": "Kỷ"
+    },
+    {
+      "id": "d98",
+      "hanzi": "星期",
+      "pinyin": "xīngqī",
+      "meaning": "tuần, thứ",
+      "example": "星期一",
+      "examplePinyin": "xīngqī yī",
+      "exampleMeaning": "Thứ 2",
+      "mnemonic": "星 = 日(mặt trời) + 生(sinh ra): những “mặt trời nhỏ” mọc trên trời đêm → SAO. 期 = 其(kỳ) + 月(trăng): chu kỳ theo trăng → KỲ. 星期 = TUẦN, THỨ. Lỗi hay gặp: viết nhầm 其 thay vì 期 (期 có 月 ở bên phải).",
+      "hanviet": "Tinh kỳ"
+    },
+    {
+      "id": "d99",
+      "hanzi": "星星",
+      "pinyin": "xīngxīng",
+      "meaning": "ngôi sao",
+      "example": "",
+      "examplePinyin": "",
+      "exampleMeaning": "",
+      "mnemonic": "星 lặp hai lần: nhiều ngôi sao lấp lánh. 日 + 生 = những mặt trời nhỏ “sinh ra” trên bầu trời đêm → NGÔI SAO.",
+      "hanviet": "Tinh tinh"
+    },
+    {
+      "id": "d100",
+      "hanzi": "昨天",
+      "pinyin": "zuótiān",
+      "meaning": "hôm qua",
+      "example": "昨天我回家见妈妈",
+      "examplePinyin": "zuótiān wǒ huí jiā jiàn māma",
+      "exampleMeaning": "hôm qua tôi về nhà gặp mẹ",
+      "mnemonic": "昨 = 日(ngày) + 乍(sạ – “chợt”): ngày vừa “chợt” trôi qua → HÔM QUA. 乍 đọc zhà, gần với zuó.",
+      "hanviet": "Tạc thiên"
+    }
+  ],
+  "progress": {
+    "d1": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 1
+      },
+      "write": {
+        "我": 100
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796535048001
+    },
+    "d5": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 1
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796535069881
+    },
+    "d6": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 1
+      },
+      "level": 2,
+      "correct": 2,
+      "wrong": 0,
+      "lastSeen": 1796553208790,
+      "write": {
+        "你": 100,
+        "好": 100
+      }
+    },
+    "d7": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 2
+      }
+    },
+    "d8": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 1
+      },
+      "write": {
+        "再": 95,
+        "见": 80
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796551916796
+    },
+    "d9": {
+      "speak": {
+        "last": 95,
+        "best": 95,
+        "attempts": 1
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 1,
+      "lastSeen": 1796552615578,
+      "write": {
+        "见": 86
+      }
+    },
+    "d11": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 1
+      },
+      "level": 2,
+      "correct": 2,
+      "wrong": 0,
+      "lastSeen": 1796553505694,
+      "write": {
+        "家": 89
+      }
+    },
+    "d13": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 1
+      },
+      "level": 2,
+      "correct": 2,
+      "wrong": 1,
+      "lastSeen": 1796553239363,
+      "write": {
+        "去": 100
+      }
+    },
+    "d15": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 1
+      },
+      "level": 0,
+      "correct": 0,
+      "wrong": 1,
+      "lastSeen": 1796530000497,
+      "write": {
+        "学": 86,
+        "生": 88
+      }
+    },
+    "d16": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 1
+      },
+      "write": {
+        "老": 82
+      }
+    },
+    "d17": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 1
+      },
+      "level": 0,
+      "correct": 0,
+      "wrong": 2,
+      "lastSeen": 1796552994018,
+      "write": {
+        "爸": 100
+      }
+    },
+    "d18": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 1
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796535589201
+    },
+    "d19": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 1
+      },
+      "level": 2,
+      "correct": 2,
+      "wrong": 0,
+      "lastSeen": 1797477531043,
+      "write": {
+        "姐": 96
+      }
+    },
+    "d20": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 1
+      },
+      "level": 2,
+      "correct": 2,
+      "wrong": 0,
+      "lastSeen": 1796536005456,
+      "write": {
+        "哥": 91
+      }
+    },
+    "d21": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 1
+      },
+      "level": 2,
+      "correct": 2,
+      "wrong": 2,
+      "lastSeen": 1796553283723,
+      "write": {
+        "弟": 96
+      }
+    },
+    "d22": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 1
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796552555409,
+      "write": {
+        "妹": 100
+      }
+    },
+    "d23": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 1
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796529790498,
+      "write": {
+        "人": 85
+      }
+    },
+    "d24": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 1
+      }
+    },
+    "d25": {
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 1
+      }
+    },
+    "d28": {
+      "speak": {
+        "last": 60,
+        "best": 60,
+        "attempts": 1
+      },
+      "write": {
+        "水": 80
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1797477138508
+    },
+    "d2": {
+      "level": 2,
+      "correct": 2,
+      "wrong": 0,
+      "lastSeen": 1796535302000,
+      "write": {
+        "你": 89
+      }
+    },
+    "d38": {
+      "level": 2,
+      "correct": 2,
+      "wrong": 0,
+      "lastSeen": 1796535397360,
+      "write": {
+        "三": 100
+      }
+    },
+    "d3": {
+      "write": {
+        "他": 84
+      },
+      "level": 2,
+      "correct": 2,
+      "wrong": 0,
+      "lastSeen": 1796553635860
+    },
+    "d100": {
+      "write": {
+        "昨": 94,
+        "天": 100
+      },
+      "speak": {
+        "last": 100,
+        "best": 100,
+        "attempts": 2
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796535155273
+    },
+    "d95": {
+      "write": {
+        "这": 77
+      },
+      "level": 2,
+      "correct": 2,
+      "wrong": 0,
+      "lastSeen": 1796553395224
+    },
+    "d96": {
+      "write": {
+        "那": 100
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796535356065
+    },
+    "d69": {
+      "level": 0,
+      "correct": 0,
+      "wrong": 1,
+      "lastSeen": 1796532885060,
+      "write": {
+        "买": 95
+      }
+    },
+    "d12": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796535056568,
+      "write": {
+        "回": 100
+      }
+    },
+    "d98": {
+      "level": 1,
+      "correct": 2,
+      "wrong": 1,
+      "lastSeen": 1796615198561,
+      "write": {
+        "星": 93,
+        "期": 84
+      }
+    },
+    "d36": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 1,
+      "lastSeen": 1796552427898,
+      "write": {
+        "小": 100
+      }
+    },
+    "d61": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 1,
+      "lastSeen": 1796552587402,
+      "write": {
+        "很": 100
+      }
+    },
+    "d42": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796535266001,
+      "write": {
+        "今": 73
+      }
+    },
+    "d56": {
+      "level": 2,
+      "correct": 2,
+      "wrong": 1,
+      "lastSeen": 1796553302613,
+      "write": {
+        "四": 94
+      }
+    },
+    "d14": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796535366808
+    },
+    "d57": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796535389769
+    },
+    "d58": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796535410705
+    },
+    "d52": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796535489224
+    },
+    "d37": {
+      "level": 2,
+      "correct": 2,
+      "wrong": 0,
+      "lastSeen": 1797477478926,
+      "write": {
+        "一": 100
+      }
+    },
+    "d4": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796535508872,
+      "write": {
+        "她": 86
+      }
+    },
+    "d99": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 1,
+      "lastSeen": 1796535901622,
+      "write": {
+        "星": 97
+      }
+    },
+    "d33": {
+      "level": 2,
+      "correct": 2,
+      "wrong": 0,
+      "lastSeen": 1796552917694,
+      "write": {
+        "是": 100
+      }
+    },
+    "d35": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 1,
+      "lastSeen": 1796615215571
+    },
+    "d97": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796535619889
+    },
+    "d10": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796535654001,
+      "write": {
+        "钱": 78
+      }
+    },
+    "umxbgrqnx6e76": {
+      "write": {
+        "再": 77
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796553600235
+    },
+    "umxbgia89mn4f": {
+      "write": {
+        "日": 100
+      },
+      "level": 1,
+      "correct": 2,
+      "wrong": 1,
+      "lastSeen": 1797474459007
+    },
+    "d34": {
+      "write": {
+        "不": 93
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796551280111
+    },
+    "umxbg835ajz4j": {
+      "write": {
+        "太": 100
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 2,
+      "lastSeen": 1796617484619
+    },
+    "umxbg74i90185": {
+      "write": {
+        "难": 84
+      },
+      "level": 2,
+      "correct": 2,
+      "wrong": 0,
+      "lastSeen": 1796553160395
+    },
+    "umxbg3y4a97ip": {
+      "write": {
+        "吗": 91
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 1,
+      "lastSeen": 1796551948453
+    },
+    "umxbfyzk70f0n": {
+      "write": {
+        "八": 100
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796551732562
+    },
+    "umxbg6jjd4f9a": {
+      "write": {
+        "语": 82
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796551804037
+    },
+    "umxbga4e4bohp": {
+      "write": {
+        "男": 89
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796552032329
+    },
+    "umxbfjp2plhty": {
+      "write": {
+        "学": 82,
+        "校": 79
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 1,
+      "lastSeen": 1797409878237
+    },
+    "umxbgdkkeeugr": {
+      "level": 1,
+      "correct": 2,
+      "wrong": 1,
+      "lastSeen": 1797474442871,
+      "write": {
+        "取": 100
+      }
+    },
+    "umxbgconbm10r": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796552466786,
+      "write": {
+        "银": 88,
+        "行": 91
+      }
+    },
+    "d43": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796552487688
+    },
+    "d55": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 1,
+      "lastSeen": 1797477376556,
+      "write": {
+        "二": 100
+      }
+    },
+    "umxbfngo3fqyv": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796552527148,
+      "write": {
+        "哪": 97
+      }
+    },
+    "umxbfzw78quc6": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796552564985
+    },
+    "umxbg0id8ybu4": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796552601178,
+      "write": {
+        "马": 55
+      }
+    },
+    "umxbfod72czr7": {
+      "level": 0,
+      "correct": 1,
+      "wrong": 2,
+      "lastSeen": 1797477433819,
+      "write": {
+        "哪": 90,
+        "儿": 100
+      }
+    },
+    "umxbgeb661u63": {
+      "write": {
+        "信": 82
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796552759556
+    },
+    "umxbgggl5b5ru": {
+      "write": {
+        "天": 100
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796552930767
+    },
+    "umxbg4uh4b1le": {
+      "write": {
+        "汉": 100
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796553348612
+    },
+    "umxbflv08ilpn": {
+      "write": {
+        "校": 78
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796553437045
+    },
+    "umxbg1f5xkpcs": {
+      "write": {
+        "女": 90
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 1,
+      "lastSeen": 1796617439956
+    },
+    "umxbg3byj3l8m": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796617575603
+    },
+    "umxhc2uktyexc": {
+      "write": {
+        "的": 73
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1797477112868
+    },
+    "umxip85mh7mqq": {
+      "write": {
+        "情": 80
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 1,
+      "lastSeen": 1797477183059
+    },
+    "umxiq0ug6raly": {
+      "write": {
+        "渴": 83
+      },
+      "level": 0,
+      "correct": 1,
+      "wrong": 2,
+      "lastSeen": 1797477618556
+    },
+    "umxiqrah3cu30": {
+      "write": {
+        "酒": 92
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1797409815926
+    },
+    "umxhbg9i5446p": {
+      "write": {
+        "哪": 97,
+        "里": 81
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1797477352372
+    },
+    "d27": {
+      "write": {
+        "喝": 98
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1797409660214
+    },
+    "umxhb3a716fkd": {
+      "write": {
+        "这": 77,
+        "儿": 100
+      },
+      "level": 0,
+      "correct": 0,
+      "wrong": 1,
+      "lastSeen": 1797409760398
+    },
+    "umxhb6rbpns53": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1797409797918
+    },
+    "umxohi1y9ceuj": {
+      "level": 2,
+      "correct": 2,
+      "wrong": 0,
+      "lastSeen": 1797477472308,
+      "write": {
+        "忍": 84
+      }
+    },
+    "d65": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1797409921354
+    },
+    "d45": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1797409980882
+    },
+    "umxhbd3p0er9e": {
+      "write": {
+        "那": 87,
+        "里": 83
+      },
+      "level": 0,
+      "correct": 0,
+      "wrong": 1,
+      "lastSeen": 1797474577447
+    },
+    "umxedwcgvcbfn": {
+      "write": {
+        "对": 89,
+        "不": 93,
+        "起": 95
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1797477282235
+    },
+    "d79": {
+      "write": {
+        "坐": 100
+      },
+      "level": 0,
+      "correct": 0,
+      "wrong": 1,
+      "lastSeen": 1797477207019
+    },
+    "umxbgjvq142ma": {
+      "write": {
+        "明": 86
+      },
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1797477566364
+    },
+    "umxipc5rx8u87": {
+      "level": 0,
+      "correct": 0,
+      "wrong": 1,
+      "lastSeen": 1797477658996
+    }
+  },
+  "stats": {
+    "streak": 2,
+    "lastDate": "2026-12-17",
+    "history": {
+      "2026-12-04": 21,
+      "2026-12-06": 168,
+      "2026-12-07": 7,
+      "2026-12-08": 48,
+      "2026-12-10": 1,
+      "2026-12-11": 30,
+      "2026-12-16": 13,
+      "2026-12-17": 45
+    },
+    "best": 3
+  },
+  "radicals": {
+    "山": {
+      "level": 0,
+      "correct": 0,
+      "wrong": 1,
+      "lastSeen": 1796713215998,
+      "write": 63
+    },
+    "走": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796713236364,
+      "write": 96
+    },
+    "手": {
+      "level": 1,
+      "correct": 1,
+      "wrong": 0,
+      "lastSeen": 1796713263957,
+      "write": 85
+    },
+    "寸": {
+      "write": 100
+    }
+  }
+}
